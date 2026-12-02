@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Pengajuan | RuangPeduli</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Flow+Circular&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">RuangPeduli</div>
+        <a href="/petugas/pengajuan.html" class="btnPerbarui">
+            Kembali
+        </a>
+    </nav>
+
+    <main class="formContainer">
+
+        <div class="formHeader">
+            <h2>Detail Pengajuan Siswa</h2>
+            <p>Informasi lengkap pengajuan bantuan siswa.</p>
+        </div>
+
+        <!-- IDENTITAS SISWA -->
+        <div class="formCard">
+            <h3>Identitas Siswa</h3>
+
+            <div class="detailItem">
+                <label>Nama Siswa</label>
+                <p id="namaDetail">Memuat...</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Username</label>
+                <p id="usernameDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Kelas</label>
+                <p id="kelasDetail">-</p>
+            </div>
+        </div>
+
+        <!-- INFORMASI PENGAJUAN -->
+        <div class="formCard">
+            <h3>Informasi Pengajuan</h3>
+
+            <div class="detailItem">
+                <label>Alamat</label>
+                <p id="alamatDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Status Tinggal</label>
+                <p id="tinggalDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Kondisi Hunian</label>
+                <p id="hunianDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Kondisi Keluarga</label>
+                <p id="keluargaDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Kendala atau Cerita Siswa</label>
+                <p id="kendalaDetail">-</p>
+            </div>
+        </div>
+
+        <!-- FOTO PENGAJUAN -->
+        <div class="formCard">
+            <h3>Foto Pendukung</h3>
+        
+            <div class="fotoDetail">
+                <img id="fotoDetail" src="" alt="Foto pendukung pengajuan" hidden>
+                <p id="tidakAdaFoto">Siswa tidak melampirkan foto.</p>
+            </div>
+        </div>
+
+        <!-- INFORMASI PETUGAS -->
+        <div class="formCard">
+            <h3>Informasi Penanganan</h3>
+
+            <div class="detailItem">
+                <label>Status Pengajuan</label>
+                <p id="statusDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Pesan untuk Siswa</label>
+                <p id="pesanDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Catatan Internal Petugas</label>
+                <p id="catatanDetail">-</p>
+            </div>
+
+            <div class="detailItem">
+                <label>Terakhir Diperbarui</label>
+                <p id="tanggalDetail">-</p>
+            </div>
+        </div>
+
+        <!-- FORM TINDAK LANJUT -->
+        <div class="formCard">
+            <h3>Perbarui Penanganan</h3>
+
+            <form id="formTindakLanjut">
+
+                <div class="formGroup">
+                    <label for="statusBaru">Status Pengajuan</label>
+                    <select id="statusBaru" required>
+                        <option value="belum_ditinjau">Belum Ditinjau</option>
+                        <option value="perlu_komunikasi">Perlu Komunikasi</option>
+                        <option value="dirujuk_bk">Dirujuk BK</option>
+                        <option value="dalam_pendampingan">Dalam Pendampingan</option>
+                        <option value="selesai">Selesai</option>
+                    </select>
+                </div>
+
+                <div class="formGroup">
+                    <label for="pesanBaru">Pesan untuk Siswa</label>
+                    <textarea id="pesanBaru" placeholder="Tuliskan pesan yang akan dilihat siswa..."></textarea>
+                </div>
+
+                <div class="formGroup">
+                    <label for="catatanBaru">Catatan Internal Petugas</label>
+                    <textarea id="catatanBaru" placeholder="Catatan khusus petugas..."></textarea>
+                    <small>Catatan ini hanya dapat dilihat oleh petugas.</small>
+                </div>
+
+                <div class="formAction">
+                    <button type="submit" class="btnKirim" id="btnSimpanTindakLanjut">
+                        Simpan Perubahan
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

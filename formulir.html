@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Siswa | RuangPeduli</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Flow+Circular&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h3>RuangPeduli</h3>
+            <p>Pendataan & Dukungan Siswa • SMKN 8 Malang</p>
+        </div>
+
+        <a href="/siswa/dashboard.html" class="btnPerbarui">
+            Kembali ke Dashboard
+        </a>
+    </nav>
+
+    <main class="formContainer">
+        <section class="formHeader">
+            <p class="judulKecil">Formulir Siswa</p>
+            <h2>Data Kondisi dan Dukungan Siswa</h2>
+            <p>Silahkan isi informasi berikut dengan jujur. Data kami dijaga kerahasiaannya dan hanya digunakan untuk kebutuhan pendampingan siswa.</p>
+        </section>
+
+        <form id="formPengajuan">
+            <section class="formCard">
+                <h3>Informasi Tempat Tinggal</h3>
+
+                <div class="formGroup">
+                    <label for="alamat">Alamat Tempat Tinggal</label>
+                    <textarea id="alamat" name="alamat" placeholder="Masukkan alamat tempat tinggal kamu..." required></textarea>
+                </div>
+
+                <div class="formGroup">
+                    <label for="status_tinggal">Status Tinggal</label>
+                    <select name="status_tinggal" id="status_tinggal" required>
+                        <option value="">Pilih status tinggal</option>
+                        <option value="bersama_orang_tua">Bersama Orang Tua</option>
+                        <option value="wali_keluarga">Wali Keluarga</option>
+                        <option value="kos">Kos</option>
+                        <option value="lainnya">Lainnya</option>
+                        <option value="tidak_ingin_menjawab">Tidak Ingin Menjawab</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="formCard">
+                <h3>Kondisi Tempat Tinggal</h3>
+
+                <div class="formGroup">
+                    <label for="kondisi_hunian">Bagaimana kondisi hunian kamu?</label>
+                    <select name="kondisi_hunian" id="kondisi_hunian" required>
+                        <option value="">Pilih kondisi hunian</option>
+                        <option value="layak">Layak</option>
+                        <option value="cukup">Cukup</option>
+                        <option value="perlu_perbaikan">Perlu Perbaikan</option>
+                        <option value="tidak_ingin_menjawab">Tidak Ingin Menjawab</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="formCard">
+                <h3>Kondisi Keluarga</h3>
+
+                <div class="formGroup">
+                    <label for="kondisi_keluarga">Saat ini kamu tinggal bersama siapa?</label>
+                    <select name="kondisi_keluarga" id="kondisi_keluarga" required>
+                        <option value="">Pilih kondisi keluarga</option>
+                        <option value="tinggal_dengan_orang_tua">Tinggal dengan Orang Tua</option>
+                        <option value="salah_satu_orang_tua">Salah Satu Orang Tua</option>
+                        <option value="wali_keluarga">Wali Keluarga</option>
+                        <option value="lainnya">Lainnya</option>
+                        <option value="tidak_ingin_menjawab">Tidak Ingin Menjawab</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="formGroup">
+                <h3>Kendala atau Cerita Singkat</h3>
+                
+                <label for="kendala">Apakah ada kendala yang ingin disampaikan?</label>
+                <textarea name="kendala" id="kendala" placeholder="Ceritakan jika ada hal yang ingin disampaikan (opsional)..."></textarea>
+                <small>Bagian ini boleh dikosongkan jika kamu tidak ingin bercerita.</small>
+            </section>
+
+            <!-- Upload Foto -->
+            <section class="formCard">
+                <h3>Foto Kondisi Tempat Tinggal</h3>
+            
+                <div class="formGroup">
+                    <label for="foto">Unggah Foto (Opsional)</label>
+                
+                    <input
+                        type="file"
+                        id="foto"
+                        name="foto"
+                        accept="image/jpeg, image/png"
+                    >
+                
+                    <small>
+                        Format JPG, JPEG, atau PNG. Maksimal 5 MB.
+                    </small>
+                </div>
+            
+                <div id="previewContainer" style="display: none;">
+                    <p>Pratinjau Foto:</p>
+                    <img
+                        id="previewFoto"
+                        alt="Pratinjau foto yang dipilih"
+                        style="max-width: 250px; width: 100%; border-radius: 10px;"
+                    >
+                </div>
+            </section>
+
+            <div class="formAction">
+                <button type="submit" class="btnKirim" id="btnKirim">Kirim Pengajuan</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        Prototipe UI/UX • Aplikasi Pendataan Kondisi dan Dukungan Siswa
+        • Kompetensi Keahlian RPL — SMKN 8 Malang
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

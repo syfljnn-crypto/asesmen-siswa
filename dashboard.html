@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Siswa | RuangPeduli</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Flow+Circular&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h3>RuangPeduli</h3>
+            <p>Pendataan & Dukungan Siswa • SMKN 8 Malang</p>
+        </div>
+
+        <div class="navRight">
+            <div class="identitasSiswa">
+                <h4 id="namaSiswa">Memuat nama...</h4>
+                <p>Siswa • Kelas <span id="kelasSiswa">Memuat kelas...</span></p>
+            </div>
+
+            <button type="button" class="btnLogout" id="btnLogout">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="18" height="18"
+                    viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                    <polyline points="16 17 21 12 16 7"/>
+                    <line x1="21" y1="12" x2="9" y2="12"/>
+                </svg>
+                Keluar
+            </button>
+        </div>
+    </nav>
+
+    <main class="dashboardContainer">
+        <section class="card-sapa">
+            <div class="sapaText">
+                <span class="labelSapa">Ruang Pribadi Siswa</span>
+                <h2>Halo, <span id="namaSapaan">Siswa</span>👋</h2>
+                <p>Informasi yang kamu sampaikan di sini hanya dapat diakses oleh kamu dan petugas pendamping sekolah. Kamu berhak memilih "Tidak ingin menjawab" pada pertanyaan yang terasa sensitif.</p>
+            </div>
+        
+            <div class="fiturUp">
+                <a href="/siswa/dashboard.html" class="fiturStatus active">
+                    Status & Tindak Lanjut
+                </a>
+            
+                <a href="/siswa/formulir.html" class="fiturIsi">
+                    Isi/Ubah Formulir
+                </a>
+            </div>
+        </section>
+
+        <section class="cardStatus">
+            <div class="statusHeader">
+                <div>
+                    <p class="judulKecil">Status Pendampingan Saat Ini</p>
+
+                    <div class="statusInfo">
+                        <span class="statusBadge" id="statusPengajuan">
+                            Memuat status...
+                        </span>
+
+                        <span class="tanggalUpdate" id="tanggalUpdate">
+                            Memuat tanggal...
+                        </span>
+                    </div>
+                </div>
+
+                <a href="/siswa/formulir.html" class="btnPerbarui">
+                    Perbarui Data Saya
+                </a>
+            </div>
+
+            <div class="garis"></div>
+
+            <div class="pesanSection">
+                <h4>Pesan dari Petugas Pendamping</h4>
+
+                <div class="pesanBox">
+                    <p id="pesanPetugas">Belum ada pesan dari petugas.</p>
+                </div>
+
+                <p class="privasi">• Privasi terjaga: Hanya kamu yang dapat melihat
+                    status dan pesan pada halaman ini.</p>
+            </div>
+        </section>
+
+        <section class="cardRingkasan">
+            <h3>Ringkasan Data Kondisi yang Kamu Kirim</h3>
+
+            <div class="dataGrid">
+                <div class="dataItem">
+                    <label>Alamat Tempat Tinggal</label>
+                    <p id="alamatSiswa">Memuat alamat...</p>
+                </div>
+
+                <div class="dataItem">
+                    <label>Status Tinggal</label>
+                    <p id="statusTinggal">Memuat data...</p>
+                </div>
+
+                <div class="dataItem">
+                    <label>Kondisi Hunian</label>
+                    <p id="kondisiHunian">Memuat Data...</p>
+                </div>
+
+                <div class="dataItem">
+                    <label>Kondisi Keluarga</label>
+                    <p id="kondisiKeluarga">Memuat data...</p>
+                </div>
+
+                <div class="dataItem fullWidth">
+                    <label>Kendala / Cerita Singkat (Opsional)</label>
+                    <p id="kendalaSiswa">Belum ada kendala yang disampaikan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cardAlur">
+            <h3>Alur Pendampingan</h3>
+            <p class="deskripsiAlur">Penjelasan arti setiap status pengajuanmu:</p>
+
+            <div class="alurItem">
+                <span class="alurBadge belum">Belum Ditinjau</span>
+                <p>Data berhasil masuk dan menunggu dibaca oleh petugas.</p>
+            </div>
+
+            <div class="alurItem">
+                <span class="alurBadge komunikasi">Perlu Komunikasi</span>
+                <p>Petugas ingin berdiskusi ringan untuk memahami kebutuhanmu.</p>
+            </div>
+
+            <div class="alurItem">
+                <span class="alurBadge pendampingan">Dalam Pendampingan</span>
+                <p>Proses dukungan atau solusi sedang berjalan bersama.</p>
+            </div>
+
+            <div class="alurItem">
+                <span class="alurBadge rujukan">Dirujuk BK</span>
+                <p>Diteruskan ke guru BK untuk pendampingan lebih lanjut.</p>
+            </div>
+
+            <div class="alurItem">
+                <span class="alurBadge selesai">Selesai</span>
+                <p>Pendampingan telah selesai dan kebutuhan tertangani.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        Prototipe UI/UX • Aplikasi Pendataan Kondisi dan Dukungan Siswa
+        • Kompetensi Keahlian RPL — SMKN 8 Malang
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
